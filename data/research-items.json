@@ -1,5 +1,220 @@
 [
   {
+    "title": "From Pixels to Practice: Artificial Intelligence-Integrated Three-Dimensional Printing of Patient-Specific Congenital Heart Models for Surgical Planning and Training.",
+    "source_type": "automatically imported PubMed record",
+    "authors": "Uniyal J, Balaji A, Mattam K",
+    "source": "Cureus",
+    "date": "2026-11-29",
+    "focus": [
+      "transfer",
+      "workflow"
+    ],
+    "evidence": "external",
+    "relevance": "Automatically imported because it matched the CBCT AI research radar search profile; manual screening is recommended before citing.",
+    "method": "Three-dimensional (3D) printed models and virtual models of congenital heart disease (CHD) are used for preoperative planning, procedural rehearsal, training and family communication.",
+    "metrics": "Metrics not parsed automatically. Open the source and extract DSC, HD95, ASSD, kappa, ICC, time, or safety-margin endpoints if reported.",
+    "limitation": "Imported by query 'transfer_tubular_structures'. Relevance and evidence level need manual confirmation.",
+    "pmid": "43109021",
+    "doi": "10.7759/cureus.120426",
+    "links": [
+      [
+        "PMID 43109021",
+        "https://pubmed.ncbi.nlm.nih.gov/43109021/"
+      ],
+      [
+        "DOI",
+        "https://doi.org/10.7759/cureus.120426"
+      ]
+    ],
+    "added_by": "scripts/update_literature.py",
+    "added_at": "2026-12-01T10:56:49Z",
+    "screening_score": 13
+  },
+  {
+    "title": "ImplantPlanNet: A deep learning framework for automatic implant planning from preoperative CBCT images.",
+    "source_type": "automatically imported PubMed record",
+    "authors": "Yang J, Liu Q, Yang H, et al.",
+    "source": "Journal of dentistry",
+    "date": "2026-07-27",
+    "focus": [
+      "implant",
+      "tool",
+      "workflow"
+    ],
+    "evidence": "resource",
+    "relevance": "Automatically imported because it matched the CBCT AI research radar search profile; manual screening is recommended before citing.",
+    "method": "Preoperative implant planning based on cone-beam computed tomography (CBCT) images supports prosthetically driven treatment but remains time-consuming and experience-dependent.",
+    "metrics": "Metrics not parsed automatically. Open the source and extract DSC, HD95, ASSD, kappa, ICC, time, or safety-margin endpoints if reported.",
+    "limitation": "Imported by query 'dental_cbct_ai_workflow'. Relevance and evidence level need manual confirmation.",
+    "pmid": "42508797",
+    "doi": "10.1016/j.jdent.2026.106925",
+    "links": [
+      [
+        "PMID 42508797",
+        "https://pubmed.ncbi.nlm.nih.gov/42508797/"
+      ],
+      [
+        "DOI",
+        "https://doi.org/10.1016/j.jdent.2026.106925"
+      ]
+    ],
+    "added_by": "scripts/update_literature.py",
+    "added_at": "2026-12-01T10:56:48Z",
+    "screening_score": 12
+  },
+  {
+    "title": "A comparative evaluation of multiple enlarged perivascular space segmentation tools.",
+    "source_type": "automatically imported PubMed record",
+    "authors": "LeFevre JD, Robb WH, Liu D, et al.",
+    "source": "Magnetic resonance imaging",
+    "date": "2026-07-22",
+    "focus": [
+      "tool",
+      "transfer"
+    ],
+    "evidence": "external",
+    "relevance": "Automatically imported because it matched the CBCT AI research radar search profile; manual screening is recommended before citing.",
+    "method": "Enlarged perivascular spaces (ePVS) are a marker of cerebral small vessel disease, potentially reflecting reduced waste clearance.",
+    "metrics": "Metrics not parsed automatically. Open the source and extract DSC, HD95, ASSD, kappa, ICC, time, or safety-margin endpoints if reported.",
+    "limitation": "Imported by query 'transfer_tubular_structures'. Relevance and evidence level need manual confirmation.",
+    "pmid": "42486379",
+    "doi": "10.1016/j.mri.2026.110749",
+    "links": [
+      [
+        "PMID 42486379",
+        "https://pubmed.ncbi.nlm.nih.gov/42486379/"
+      ],
+      [
+        "DOI",
+        "https://doi.org/10.1016/j.mri.2026.110749"
+      ]
+    ],
+    "added_by": "scripts/update_literature.py",
+    "added_at": "2026-12-01T10:56:49Z",
+    "screening_score": 10
+  },
+  {
+    "title": "AI-assisted software development in digital dentistry: A technical innovation report with three open-source applications.",
+    "source_type": "automatically imported PubMed record",
+    "authors": "Reymus M, Tichy A, Diegritz C, et al.",
+    "source": "Journal of dentistry",
+    "date": "2026-06-26",
+    "focus": [
+      "tool",
+      "workflow"
+    ],
+    "evidence": "resource",
+    "relevance": "Automatically imported because it matched the CBCT AI research radar search profile; manual screening is recommended before citing.",
+    "method": "To present a feasible workflow for artificial intelligence (AI)-assisted software engineering in dentistry as a technical innovation report.",
+    "metrics": "Metrics not parsed automatically. Open the source and extract DSC, HD95, ASSD, kappa, ICC, time, or safety-margin endpoints if reported.",
+    "limitation": "Imported by query 'dental_cbct_ai_workflow'. Relevance and evidence level need manual confirmation.",
+    "pmid": "42361884",
+    "doi": "10.1016/j.jdent.2026.106864",
+    "links": [
+      [
+        "PMID 42361884",
+        "https://pubmed.ncbi.nlm.nih.gov/42361884/"
+      ],
+      [
+        "DOI",
+        "https://doi.org/10.1016/j.jdent.2026.106864"
+      ]
+    ],
+    "added_by": "scripts/update_literature.py",
+    "added_at": "2026-12-01T10:56:48Z",
+    "screening_score": 10
+  },
+  {
+    "title": "Methodological Design for Three-Dimensional Assessment of Maxillary and Mandibular Impacted Canines by Cone-Beam Computed Tomography: A Scoping Review.",
+    "source_type": "automatically imported PubMed record",
+    "authors": "Gurgel M, Saraiva AC, Pereira AB, et al.",
+    "source": "Orthodontics & craniofacial research",
+    "date": "2026-07-02",
+    "focus": [
+      "workflow"
+    ],
+    "evidence": "internal",
+    "relevance": "Automatically imported because it matched the CBCT AI research radar search profile; manual screening is recommended before citing.",
+    "method": "To map and critically synthesize the methodological approaches used for the CBCT-based evaluation of maxillary and mandibular impacted canines (ICs), with emphasis on imaging protocols, anatomical variables, and diagnostic frameworks.",
+    "metrics": "Metrics not parsed automatically. Open the source and extract DSC, HD95, ASSD, kappa, ICC, time, or safety-margin endpoints if reported.",
+    "limitation": "Imported by query 'dental_cbct_ai_workflow'. Relevance and evidence level need manual confirmation.",
+    "pmid": "42394277",
+    "doi": "10.1111/ocr.70154",
+    "links": [
+      [
+        "PMID 42394277",
+        "https://pubmed.ncbi.nlm.nih.gov/42394277/"
+      ],
+      [
+        "DOI",
+        "https://doi.org/10.1111/ocr.70154"
+      ]
+    ],
+    "added_by": "scripts/update_literature.py",
+    "added_at": "2026-12-01T10:56:48Z",
+    "screening_score": 9
+  },
+  {
+    "title": "Artificial intelligence for detection and segmentation of accessory root canals in endodontic imaging: A systematic review.",
+    "source_type": "automatically imported PubMed record",
+    "authors": "Guimarães HHDSD, Matos KN",
+    "source": "European journal of oral sciences",
+    "date": "2026-06-23",
+    "focus": [
+      "workflow"
+    ],
+    "evidence": "internal",
+    "relevance": "Automatically imported because it matched the CBCT AI research radar search profile; manual screening is recommended before citing.",
+    "method": "Accessory root canal anatomy, including second mesiobuccal (MB2) and middle mesial canals (MMC), is difficult to identify and may compromise endodontic outcomes when missed, supporting artificial intelligence (AI)-based diagnostic tools.",
+    "metrics": "Metrics not parsed automatically. Open the source and extract DSC, HD95, ASSD, kappa, ICC, time, or safety-margin endpoints if reported.",
+    "limitation": "Imported by query 'dental_cbct_ai_workflow'. Relevance and evidence level need manual confirmation.",
+    "pmid": "42338168",
+    "doi": "10.1111/eos.70116",
+    "links": [
+      [
+        "PMID 42338168",
+        "https://pubmed.ncbi.nlm.nih.gov/42338168/"
+      ],
+      [
+        "DOI",
+        "https://doi.org/10.1111/eos.70116"
+      ]
+    ],
+    "added_by": "scripts/update_literature.py",
+    "added_at": "2026-12-01T10:56:48Z",
+    "screening_score": 9
+  },
+  {
+    "title": "Swarm Learning for the Detection of Middle Cerebral Artery Occlusion On CT Angiography.",
+    "source_type": "automatically imported PubMed record",
+    "authors": "Harten JK, Hansel S, Creuzberg D, et al.",
+    "source": "Clinical neuroradiology",
+    "date": "2026-07-08",
+    "focus": [
+      "transfer"
+    ],
+    "evidence": "external",
+    "relevance": "Automatically imported because it matched the CBCT AI research radar search profile; manual screening is recommended before citing.",
+    "method": "Swarm Learning has been introduced as a decentralized alternative to Central Learning.",
+    "metrics": "Metrics not parsed automatically. Open the source and extract DSC, HD95, ASSD, kappa, ICC, time, or safety-margin endpoints if reported.",
+    "limitation": "Imported by query 'transfer_tubular_structures'. Relevance and evidence level need manual confirmation.",
+    "pmid": "42417974",
+    "doi": "10.1007/s00062-026-01697-7",
+    "links": [
+      [
+        "PMID 42417974",
+        "https://pubmed.ncbi.nlm.nih.gov/42417974/"
+      ],
+      [
+        "DOI",
+        "https://doi.org/10.1007/s00062-026-01697-7"
+      ]
+    ],
+    "added_by": "scripts/update_literature.py",
+    "added_at": "2026-12-01T10:56:49Z",
+    "screening_score": 8
+  },
+  {
     "title": "Pulp-to-tooth volume ratio and three-dimensional canine-molar angulation in impacted maxillary canines: A retrospective CBCT study.",
     "source_type": "automatically imported PubMed record",
     "authors": "Farronato M, Farronato D, Comparini A, et al.",
