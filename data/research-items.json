@@ -1,5 +1,36 @@
 [
   {
+    "title": "Artificial intelligence for the detection of periodontal and alveolar bone loss in dental radiographs: A systematic review and meta-analysis.",
+    "source_type": "automatically imported PubMed record",
+    "authors": "Scarano G, Pandolfi M, Giancotti L, et al.",
+    "source": "Journal of dentistry",
+    "date": "2026-12-02",
+    "focus": [
+      "tool",
+      "workflow"
+    ],
+    "evidence": "external",
+    "relevance": "Automatically imported because it matched the CBCT AI research radar search profile; manual screening is recommended before citing.",
+    "method": "This systematic review and meta-analysis assessed the diagnostic accuracy and measurement performance of artificial intelligence (AI) models for detecting, staging, and segmenting periodontal bone loss (PBL) on dental radiographs.",
+    "metrics": "Metrics not parsed automatically. Open the source and extract DSC, HD95, ASSD, kappa, ICC, time, or safety-margin endpoints if reported.",
+    "limitation": "Imported by query 'dental_cbct_ai_workflow'. Relevance and evidence level need manual confirmation.",
+    "pmid": "43126268",
+    "doi": "10.1016/j.jdent.2026.107192",
+    "links": [
+      [
+        "PMID 43126268",
+        "https://pubmed.ncbi.nlm.nih.gov/43126268/"
+      ],
+      [
+        "DOI",
+        "https://doi.org/10.1016/j.jdent.2026.107192"
+      ]
+    ],
+    "added_by": "scripts/update_literature.py",
+    "added_at": "2026-12-03T21:34:07Z",
+    "screening_score": 16
+  },
+  {
     "title": "From Pixels to Practice: Artificial Intelligence-Integrated Three-Dimensional Printing of Patient-Specific Congenital Heart Models for Surgical Planning and Training.",
     "source_type": "automatically imported PubMed record",
     "authors": "Uniyal J, Balaji A, Mattam K",
