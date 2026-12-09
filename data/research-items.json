@@ -1,5 +1,35 @@
 [
   {
+    "title": "Digital Dentistry in the Curriculum.",
+    "source_type": "automatically imported PubMed record",
+    "authors": "Nizami MZI, Sultana N, Duangthip D, et al.",
+    "source": "Journal of dental education",
+    "date": "2026-12-08",
+    "focus": [
+      "workflow"
+    ],
+    "evidence": "internal",
+    "relevance": "Automatically imported because it matched the CBCT AI research radar search profile; manual screening is recommended before citing.",
+    "method": "Digital dentistry has become a core component of contemporary clinical practice.",
+    "metrics": "Metrics not parsed automatically. Open the source and extract DSC, HD95, ASSD, kappa, ICC, time, or safety-margin endpoints if reported.",
+    "limitation": "Imported by query 'dental_cbct_ai_workflow'. Relevance and evidence level need manual confirmation.",
+    "pmid": "43152441",
+    "doi": "10.1002/jdd.70475",
+    "links": [
+      [
+        "PMID 43152441",
+        "https://pubmed.ncbi.nlm.nih.gov/43152441/"
+      ],
+      [
+        "DOI",
+        "https://doi.org/10.1002/jdd.70475"
+      ]
+    ],
+    "added_by": "scripts/update_literature.py",
+    "added_at": "2026-12-09T06:47:14Z",
+    "screening_score": 10
+  },
+  {
     "title": "Artificial intelligence for the detection of periodontal and alveolar bone loss in dental radiographs: A systematic review and meta-analysis.",
     "source_type": "automatically imported PubMed record",
     "authors": "Scarano G, Pandolfi M, Giancotti L, et al.",
