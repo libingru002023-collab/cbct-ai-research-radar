@@ -1,5 +1,95 @@
 [
   {
+    "title": "The blind spot of artificial intelligence tooth segmentation: interproximal trueness of intraoral scan, cone-beam computed tomography and fused models across different crowding levels.",
+    "source_type": "automatically imported PubMed record",
+    "authors": "Salloum J, Kmeid R, Bouserhal J, et al.",
+    "source": "Journal of dentistry",
+    "date": "2026-12-16",
+    "focus": [
+      "workflow"
+    ],
+    "evidence": "internal",
+    "relevance": "Automatically imported because it matched the CBCT AI research radar search profile; manual screening is recommended before citing.",
+    "method": "To evaluate interproximal, outer and total crown trueness of artificial intelligence (AI) segmentation of intraoral scans (IOS), cone-beam computed tomography (CBCT) and fused IOS-CBCT data across mandibular anterior crowding levels.",
+    "metrics": "Metrics not parsed automatically. Open the source and extract DSC, HD95, ASSD, kappa, ICC, time, or safety-margin endpoints if reported.",
+    "limitation": "Imported by query 'dental_cbct_ai_workflow'. Relevance and evidence level need manual confirmation.",
+    "pmid": "43198880",
+    "doi": "10.1016/j.jdent.2026.107249",
+    "links": [
+      [
+        "PMID 43198880",
+        "https://pubmed.ncbi.nlm.nih.gov/43198880/"
+      ],
+      [
+        "DOI",
+        "https://doi.org/10.1016/j.jdent.2026.107249"
+      ]
+    ],
+    "added_by": "scripts/update_literature.py",
+    "added_at": "2026-12-18T01:29:54Z",
+    "screening_score": 12
+  },
+  {
+    "title": "Anatomical Verification of Accessory Canals of the Canalis Sinuosus: A Comparison of CBCT and Cadaveric Dissection.",
+    "source_type": "automatically imported PubMed record",
+    "authors": "Piroski N, Cobos S, Ünsal G",
+    "source": "Annals of anatomy = Anatomischer Anzeiger : official organ of the Anatomische Gesellschaft",
+    "date": "2026-12-16",
+    "focus": [
+      "workflow"
+    ],
+    "evidence": "internal",
+    "relevance": "Automatically imported because it matched the CBCT AI research radar search profile; manual screening is recommended before citing.",
+    "method": "The canalis sinuosus (CS) gives rise to accessory canals (ACs) that carry anterior superior alveolar neurovascular bundles toward the alveolar ridge and anterior hard palate.",
+    "metrics": "Metrics not parsed automatically. Open the source and extract DSC, HD95, ASSD, kappa, ICC, time, or safety-margin endpoints if reported.",
+    "limitation": "Imported by query 'dental_cbct_ai_workflow'. Relevance and evidence level need manual confirmation.",
+    "pmid": "43198681",
+    "doi": "10.1016/j.aanat.2026.153422",
+    "links": [
+      [
+        "PMID 43198681",
+        "https://pubmed.ncbi.nlm.nih.gov/43198681/"
+      ],
+      [
+        "DOI",
+        "https://doi.org/10.1016/j.aanat.2026.153422"
+      ]
+    ],
+    "added_by": "scripts/update_literature.py",
+    "added_at": "2026-12-18T01:29:54Z",
+    "screening_score": 12
+  },
+  {
+    "title": "Edge-Enhanced Triple-branch Neural Network for Automatic Segmentation of Mandibular Condyle on CBCT Images.",
+    "source_type": "automatically imported PubMed record",
+    "authors": "Zhou P, Song Y, Liu X, et al.",
+    "source": "Journal of stomatology, oral and maxillofacial surgery",
+    "date": "2026-12-16",
+    "focus": [
+      "workflow"
+    ],
+    "evidence": "internal",
+    "relevance": "Automatically imported because it matched the CBCT AI research radar search profile; manual screening is recommended before citing.",
+    "method": "To develop an edge-enhanced triple-branch neural network (T-Net) to improve the accuracy of automated segmentation of the temporomandibular joint condyle.",
+    "metrics": "Metrics not parsed automatically. Open the source and extract DSC, HD95, ASSD, kappa, ICC, time, or safety-margin endpoints if reported.",
+    "limitation": "Imported by query 'dental_cbct_ai_workflow'. Relevance and evidence level need manual confirmation.",
+    "pmid": "43198667",
+    "doi": "10.1016/j.jormas.2026.103126",
+    "links": [
+      [
+        "PMID 43198667",
+        "https://pubmed.ncbi.nlm.nih.gov/43198667/"
+      ],
+      [
+        "DOI",
+        "https://doi.org/10.1016/j.jormas.2026.103126"
+      ]
+    ],
+    "added_by": "scripts/update_literature.py",
+    "added_at": "2026-12-18T01:29:54Z",
+    "screening_score": 11
+  },
+  {
     "title": "Digital Dentistry in the Curriculum.",
     "source_type": "automatically imported PubMed record",
     "authors": "Nizami MZI, Sultana N, Duangthip D, et al.",
