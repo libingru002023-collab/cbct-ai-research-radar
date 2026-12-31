@@ -1,5 +1,67 @@
 [
   {
+    "title": "Three-dimensional rendering techniques in cone beam computed tomography: principles, diagnostic applications, and technical limitations.",
+    "source_type": "automatically imported PubMed record",
+    "authors": "Sathish S, Jain A, Zaman MU",
+    "source": "World journal of radiology",
+    "date": "2026 Dec 28",
+    "focus": [
+      "tool",
+      "workflow"
+    ],
+    "evidence": "external",
+    "relevance": "Automatically imported because it matched the CBCT AI research radar search profile; manual screening is recommended before citing.",
+    "method": "Cone beam computed tomography (CBCT) is a pivotal three-dimensional imaging modality providing high spatial resolution and isotropic volumetric datasets, with radiation exposure varying according to scanner, field of view, acquisition protocol, and clinical indication, and potentially lower than conventional multidetec",
+    "metrics": "Metrics not parsed automatically. Open the source and extract DSC, HD95, ASSD, kappa, ICC, time, or safety-margin endpoints if reported.",
+    "limitation": "Imported by query 'dental_cbct_ai_workflow'. Relevance and evidence level need manual confirmation.",
+    "pmid": "43256065",
+    "doi": "10.4329/wjr.129143",
+    "links": [
+      [
+        "PMID 43256065",
+        "https://pubmed.ncbi.nlm.nih.gov/43256065/"
+      ],
+      [
+        "DOI",
+        "https://doi.org/10.4329/wjr.129143"
+      ]
+    ],
+    "added_by": "scripts/update_literature.py",
+    "added_at": "2026-12-31T02:46:58Z",
+    "screening_score": 21
+  },
+  {
+    "title": "Assessment of Progression of Pre-Eruptive Intracoronal Resorption (PEIR): Longitudinal Case Reports With 6- and 15-Year Follow-Up, With the Aid of Orthopantomography and Cone-Beam Computed Tomography.",
+    "source_type": "automatically imported PubMed record",
+    "authors": "Mazinis E, Ioannidis K",
+    "source": "Case reports in dentistry",
+    "date": "2026-12-29",
+    "focus": [
+      "implant",
+      "workflow"
+    ],
+    "evidence": "internal",
+    "relevance": "Automatically imported because it matched the CBCT AI research radar search profile; manual screening is recommended before citing.",
+    "method": "This study is aimed at presenting two rare cases of pre-eruptive intracoronal resorption (PEIR) incidentally identified on orthopantomographs (OPGs) and cone-beam computed tomography (CBCT) scans, with long-term radiographic follow-up.",
+    "metrics": "Metrics not parsed automatically. Open the source and extract DSC, HD95, ASSD, kappa, ICC, time, or safety-margin endpoints if reported.",
+    "limitation": "Imported by query 'dental_cbct_ai_workflow'. Relevance and evidence level need manual confirmation.",
+    "pmid": "43256104",
+    "doi": "10.1155/crid/3224196",
+    "links": [
+      [
+        "PMID 43256104",
+        "https://pubmed.ncbi.nlm.nih.gov/43256104/"
+      ],
+      [
+        "DOI",
+        "https://doi.org/10.1155/crid/3224196"
+      ]
+    ],
+    "added_by": "scripts/update_literature.py",
+    "added_at": "2026-12-31T02:46:58Z",
+    "screening_score": 14
+  },
+  {
     "title": "ZyGuard: A Multimodal Deep Learning System for Supporting Surgical Technique Selection in Zygomatic Implant Placement.",
     "source_type": "automatically imported PubMed record",
     "authors": "Tao B, Sun B, Li Y, et al.",
